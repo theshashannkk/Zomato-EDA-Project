@@ -185,7 +185,7 @@ The dataset was also analyzed to understand the distribution of vegetarian and n
 Cuisine-level analysis was performed to identify the distribution and popularity of different cuisines within the dataset.
 
 <p align="center">
-  <img src="Images/distribution_of_cuisine.png" alt="Cuisine Distribution" width="45%">
+  <img src="Images/distribution_of _cuisine.png" alt="Cuisine Distribution" width="45%">
 </p>
 
 ---
